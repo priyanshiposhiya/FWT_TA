@@ -3,9 +3,11 @@
 // import FunctionComponent from "./lab_15/FunctionComponent"
 
 // lab 16
-import { Parent } from "./lab_16/PropsDemo"
-import { Button } from "./lab_16/EventHandling"
-import { Display } from "./lab_16/ConditionalRendering"
+// import { Parent } from "./lab_16/PropsDemo"
+// import { Button } from "./lab_16/EventHandling"
+// import { Display } from "./lab_16/ConditionalRendering"
+
+import PropsUsingCard from "./lab_16/PropsDemo"
 
 
 
@@ -17,9 +19,11 @@ function App() {
       <ClassComponent /> */}
 
       {/* lab 16 */}
-      {/* <Parent /> */}
-      {/* <Button /> */}
-      <Display />
+      {/* <Parent />
+      <Button />
+      <Display /> */}
+
+      <PropsUsingCard />
       
       
 
