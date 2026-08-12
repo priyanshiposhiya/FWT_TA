@@ -10,9 +10,14 @@
 // import Display  from "./lab_16/ConditionalRendering"
 
 // lab 16 Extra
-import Navbar from "./lab_16_Extra/Components/Navbar/Navbar"
-import Home from "./lab_16_Extra/Components/Home/Home"
-import Footer from "./lab_16_Extra/Components/Footer/Footer"
+// import Navbar from "./lab_16_Extra/Components/Navbar/Navbar"
+// import Home from "./lab_16_Extra/Components/Home/Home"
+// import Footer from "./lab_16_Extra/Components/Footer/Footer"
+
+// lab 17
+// import MapDemo from "./lab_17/MapDemo"
+// import StudentDemo from "./lab_17/Student"
+import ProductDemo from "./lab_17/Product"
 
 
 
@@ -29,12 +34,17 @@ function App() {
       {/* <PropsUsingCard /> */}
       {/* <Button /> */}
       {/* <Display /> */}
-      
 
       {/* lab 16 Extra */}
-      <Navbar />
+      {/* <Navbar />
       <Home />
-      <Footer />
+      <Footer /> */}
+
+      {/* lab 17 */}
+      {/* <MapDemo /> */}
+      {/* <StudentDemo /> */}
+      <ProductDemo />
+      
       
       
     </>
