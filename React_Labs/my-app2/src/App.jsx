@@ -17,7 +17,14 @@
 // lab 17
 // import MapDemo from "./lab_17/MapDemo"
 // import StudentDemo from "./lab_17/Student"
-import ProductDemo from "./lab_17/Product"
+// import ProductDemo from "./lab_17/Product"
+
+// lab 20
+// import { BrowserRouter, Route, Routes } from "react-router-dom"
+// import About from "./lab_20/about"
+// import Contact from "./lab_20/contact"
+// import Home from "./lab_20/home"
+// import Layout from "./lab_20/layout"
 
 
 
@@ -43,7 +50,20 @@ function App() {
       {/* lab 17 */}
       {/* <MapDemo /> */}
       {/* <StudentDemo /> */}
-      <ProductDemo />
+      {/* <ProductDemo /> */}
+
+      {/* lab 20 */}
+      {/* <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Layout/>}>
+          <Route index path="/home" element={<Home/>} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+        </Route>
+      </Routes>
+    </BrowserRouter> */}
+
+  
       
       
       
