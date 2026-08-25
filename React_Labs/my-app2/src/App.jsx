@@ -34,10 +34,13 @@
 // import Login_Demo from "./lab_21_Extra/Login_Demo";
 
 // lab 18
-import { useState } from "react";
+// import { useState } from "react";
 // import A from "./lab_18/A";
 // import A from "./lab_18/Props_Drilling";
-import Login from "./lab_18/Login"; 
+// import Login from "./lab_18/Login"; 
+
+// lab 19
+import AppContent from "./lab_19/App_Content";
 
 function App() {
   // const [name, setName] = useState(" ")
@@ -93,7 +96,10 @@ function App() {
         </div>
       </div> */}
 
-      <Login />
+      {/* <Login /> */}
+
+      {/* lab 19 */}
+      <AppContent />
       
     </>
   );
