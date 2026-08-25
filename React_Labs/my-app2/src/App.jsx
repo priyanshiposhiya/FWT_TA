@@ -26,7 +26,9 @@
 // import Home from "./lab_20/home"
 // import Layout from "./lab_20/layout"
 
-
+// lab 21
+import UseStateDemo from "./lab_21/UseStateDemo";
+import UseEffectDemo from "./lab_21/UseEffectDemo";
 
 function App() {
   return (
@@ -54,21 +56,22 @@ function App() {
 
       {/* lab 20 */}
       {/* <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Layout/>}>
-          <Route index path="/home" element={<Home/>} />
-          <Route path="/about" element={<About />} />
-          <Route path="/contact" element={<Contact />} />
-        </Route>
-      </Routes>
-    </BrowserRouter> */}
+        <Routes>
+          <Route path="/" element={<Layout />}>
+            <Route index path="/home" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/contact" element={<Contact />} />
+          </Route>
+        </Routes>
+      </BrowserRouter> */}
 
-  
-      
-      
+      {/* lab 21 */}
+      <UseStateDemo />
+      <UseEffectDemo />
+
       
     </>
-  )
+  );
 }
 
-export default App
+export default App;
