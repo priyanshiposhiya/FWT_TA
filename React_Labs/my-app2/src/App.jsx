@@ -31,9 +31,16 @@
 // import UseEffectDemo from "./lab_21/UseEffectDemo";
 
 // Extra
-import Login_Demo from "./lab_21_Extra/Login_Demo";
+// import Login_Demo from "./lab_21_Extra/Login_Demo";
+
+// lab 18
+import { useState } from "react";
+// import A from "./lab_18/A";
+// import A from "./lab_18/Props_Drilling";
+import Login from "./lab_18/Login"; 
 
 function App() {
+  // const [name, setName] = useState(" ")
   return (
     <>
       {/* lab 15 */}
@@ -73,7 +80,20 @@ function App() {
       {/* <UseEffectDemo /> */}
 
        {/* Extra */}
-      <Login_Demo /> 
+      {/* <Login_Demo />  */}
+
+      {/* lab 18 */}
+      {/* <div className="container mt-4 mb-4">
+        <div className="card shadow p-3 mx-auto" style={{ maxWidth: "500px" }}>
+          <h2 className="text-center text-primary mb-3">
+            Property Drilling 
+          </h2>
+
+          <A name={name} setName={setName} />
+        </div>
+      </div> */}
+
+      <Login />
       
     </>
   );
