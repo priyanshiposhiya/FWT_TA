@@ -40,7 +40,12 @@
 // import Login from "./lab_18/Login"; 
 
 // lab 19
-import AppContent from "./lab_19/App_Content";
+// import AppContent from "./lab_19/App_Content";
+
+// lab 22
+// import Calculator from "./lab_22/Calculator";
+// import ScientificCalculator from "./lab_22/scientificCalculator";
+
 
 function App() {
   // const [name, setName] = useState(" ")
@@ -99,8 +104,14 @@ function App() {
       {/* <Login /> */}
 
       {/* lab 19 */}
-      <AppContent />
-      
+      {/* <AppContent /> */}
+
+      {/* lab 22 */}
+      {/* <Calculator /> */}
+      {/* <ScientificCalculator /> */}
+
+      {/* lab 23 */}
+      <StudentCRUD />
     </>
   );
 }

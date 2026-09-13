@@ -1,0 +1,22 @@
+table{
+     height: 400px;
+     width: 300px;
+     background-color: black;
+     margin-top: 100px;
+ }
+ button{
+     height: 60px;
+     width: 73px;
+     font-size: x-large;
+     background-color: black;
+     color: white;
+ }
+ input{
+     height: 80px;
+     width: 300px;
+     background-color: azure;
+     font-size: x-large;
+ }
+ .clear{
+     background-color:lightcoral;
+ }
