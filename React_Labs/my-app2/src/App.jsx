@@ -46,6 +46,9 @@
 // import Calculator from "./lab_22/Calculator";
 // import ScientificCalculator from "./lab_22/scientificCalculator";
 
+// lab 23
+import StudentCRUD from "./lab_23/StudentCRUD";
+
 
 function App() {
   // const [name, setName] = useState(" ")
