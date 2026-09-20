@@ -7,7 +7,7 @@ export default function Calculator() {
 
     const handleClick=(value)=>{
         if(value=="="){
-            setExp(eval(exp))
+            setExp(String(eval(exp)))
         }
         else if(value=="AC"){
             setExp('')
@@ -31,7 +31,7 @@ export default function Calculator() {
             <td><button class="clear" onClick={()=>handleClick("AC")}>AC</button></td>
             <td><button onClick={()=>handleClick("⌦")}>⌦</button></td>
             <td><button onClick={()=>handleClick("%")}>%</button></td>
-            <td><button onClick={()=>handleClick("÷")}>÷</button></td>
+            <td><button onClick={()=>handleClick("/")}>÷</button></td>
         </tr>
         <tr>
             <td><button onClick={()=>handleClick("7")}>7</button></td>

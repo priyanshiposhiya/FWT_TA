@@ -47,8 +47,13 @@
 // import ScientificCalculator from "./lab_22/scientificCalculator";
 
 // lab 23
-import StudentCRUD from "./lab_23/StudentCRUD";
+// import StudentCRUD from "./lab_23/StudentCRUD";
 
+// lab 24
+import { BrowserRouter, Route, Routes } from "react-router-dom";
+import StudentList from "./lab_24/StudentList";
+import StudentForm from "./lab_24/StudentForm";
+import StudentDetail from "./lab_24/StudentDetail";
 
 function App() {
   // const [name, setName] = useState(" ")
@@ -114,7 +119,17 @@ function App() {
       {/* <ScientificCalculator /> */}
 
       {/* lab 23 */}
-      <StudentCRUD />
+      {/* <StudentCRUD /> */}
+
+      {/* lab 24 */}
+      <BrowserRouter>
+      <Routes>
+          <Route index path="/" element={<StudentList/>} />
+          <Route path="/add" element={<StudentForm/>} /> 
+          <Route path="/edit/:id" element={<StudentForm/>} />
+          <Route path="/detail/:id" element={<StudentDetail/>} />
+      </Routes>
+    </BrowserRouter>
     </>
   );
 }
