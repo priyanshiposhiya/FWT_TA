@@ -5,26 +5,16 @@ import "./StudentCRUD.css";
 function StudentForm() {
   const { id } = useParams();
   const navigate = useNavigate();
-
-  const apiUrl = "https://6881bbfa66a7eb81224bb260.mockapi.io/student";
-
-  const [student, setStudent] = useState({
-    name: "",
-    email: "",
-    image: "",
-  });
-
+  const apiUrl = "https://6881bbfa66a7eb81224bb260.mockapi.io/Student";
+  const [student, setStudent] = useState({name: "",email: "",image: "",});
   // Get student data only when editing
   useEffect(() => {
     if (id) {
       fetch(apiUrl + "/" + id)
         .then((res) => res.json())
-        .then((res) => {
-          setStudent(res);
-        });
+        .then((res) => {setStudent(res);});
     }
   }, [id]);
-
   const handleAddEdit = () => {
     // EDIT
     if (id) {

@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 function StudentList() {
-  const apiUrl = "https://6881bbfa66a7eb81224bb260.mockapi.io/student";
+  const apiUrl = "https://6881bbfa66a7eb81224bb260.mockapi.io/Student";
   const navigate = useNavigate();
 
   const [studentList, setStudentList] = useState([]);
